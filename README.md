@@ -39,6 +39,10 @@ The **MINTQA Knowledge Graph** (a subset of Wikidata) is available on Hugging Fa
 
 🔗 [Check the MINTQA KG here](https://huggingface.co/Sp1der/MintQA-KG/tree/main)
 
+## License
+
+The MINTQA dataset © 2024–2026 the MINTQA authors is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for details.
+
 ## Citation
 
 If you find MINTQA useful, please cite our ACL 2026 paper:
